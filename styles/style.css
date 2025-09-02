@@ -1,0 +1,145 @@
+/* =============================== */
+/* Global Styles */
+body {
+    font-family: "Segoe UI", Roboto, sans-serif;
+    background-color: #ffffff; /* ✅ forcé en blanc */
+    color: #2c3e50;
+}
+
+/* =============================== */
+/* Title Section */
+.title-container {
+    background: linear-gradient(135deg, #3a3f9e 0%, #6f74d9 100%);
+    padding: 2.5rem;
+    border-radius: 0.75rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+.main-title {
+    color: white;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+
+/* =============================== */
+/* Tabs Styling */
+.stTabs [role="tablist"] {
+    display: flex;
+    justify-content: center;
+    border: none !important;  /* ✅ suppression de la ligne en bas */
+    margin-bottom: 1.5rem;
+    gap: 1rem;
+}
+
+.stTabs [role="tab"] {
+    background: #ecf0f1;
+    color: #2c3e50;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.8rem 1.5rem;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: none;
+}
+
+.stTabs [role="tab"]:hover {
+    background: #dfe6e9;
+    border-radius: 25px 25px 0 0;
+    color: #3a3f9e;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #3a3f9e 0%, #6f74d9 100%);
+    color: white;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(58, 63, 158, 0.3);
+    border: none !important; /* ✅ pas de ligne en bas */
+}
+
+/* =============================== */
+/* Card Styling */
+.card {
+    background-color: white;
+    border-radius: 0.75rem;
+    padding: 1.8rem;
+     border-radius: 25px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 1.5rem;
+    border-left: 5px solid #3a3f9e;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+/* =============================== */
+/* Buttons */
+.stButton>button {
+    background: linear-gradient(135deg, #3a3f9e 0%, #6f74d9 100%);
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(58, 63, 158, 0.35);
+}
+
+/* =============================== */
+/* Prediction Result */
+.prediction-container {
+    background: linear-gradient(135deg, #3a3f9e 0%, #6f74d9 100%);
+    border-radius: 0.75rem;
+    padding: 2rem;
+    text-align: center;
+    margin-top: 1.5rem;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+.prediction-title {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 0.7rem;
+}
+
+.prediction-value {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+/* =============================== */
+/* Sidebar */
+.sidebar .sidebar-content {
+    background: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+}
+
+.sidebar-title {
+    color: white;
+    font-size: 5.8rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-top: 1rem;
+}
